@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "杜比拆封工具",
+    "description": "使用开源项目 dlb_mp4base / dlb_mp4demux 提供的 mp4demuxer / mp4muxer 预编译二进制，拆出 Dolby Renderer 导出 MP4 中的 EC3、H.264、AAC 等轨道，并按指定音轨顺序重新封装成 MP4；同时提供苹果音乐交付预检（ADM BWF 格式、LFE 全频内容、响度/真峰值、立体声参考同步）、LFE 低通修复预览副本和专辑批量预检。入口在左侧栏「杜比拆封工具」。内置开源项目的 macOS 预编译工具与 BSD-3 许可声明；界面与调用逻辑为 MIT 许可，免费使用。与 Dolby Laboratories 无隶属或背书关系。"
+  }
+}

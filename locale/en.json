@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Dolby demux & mux tool",
+    "description": "Uses prebuilt mp4demuxer and mp4muxer binaries from the open-source projects dlb_mp4base and dlb_mp4demux to split an MP4 exported by Dolby Renderer into EC3, H.264, AAC and other tracks, then remux it with the audio tracks in the order you choose (for example AAC first, EC3 second). Also provides an Apple Music delivery preflight for ADM BWF (format, LFE full-frequency content, loudness/true peak, stereo-reference sync), a non-destructive LFE low-pass fix preview, and album-level batch preflight. Open it from the left sidebar entry \"杜比拆封工具\". Bundled open-source macOS binaries and their BSD-3 license notices are included; the UI and calling logic are MIT-licensed and free to use. Not affiliated with or endorsed by Dolby Laboratories."
+  }
+}

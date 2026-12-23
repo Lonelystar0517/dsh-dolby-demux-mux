@@ -1,0 +1,65 @@
+{
+  "name": "dsh-dolby-demux-mux",
+  "version": "1.2.5",
+  "type": "module",
+  "description": "杜比拆封工具：使用开源项目 dlb_mp4base / dlb_mp4demux 的 mp4muxer / mp4demuxer 预编译二进制拆分并重新封装 MP4，并提供苹果音乐交付预检、LFE 检查与修复预览。",
+  "license": "MIT",
+  "author": "Lonelystar0517",
+  "homepage": "https://github.com/Lonelystar0517/dsh-dolby-demux-mux#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lonelystar0517/dsh-dolby-demux-mux.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lonelystar0517/dsh-dolby-demux-mux/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dolby",
+    "dolby-atmos",
+    "mp4",
+    "demux",
+    "mux",
+    "apple-music",
+    "lfe"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "bin",
+    "assets",
+    "licenses",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
